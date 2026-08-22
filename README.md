@@ -6,7 +6,7 @@ Projeto de automação de testes mobile utilizando **Appium** e **WebdriverIO**,
 
 Automatizar um cenário funcional simples (soma de dois números) no aplicativo nativo de Calculadora do Android, validando o resultado exibido na tela.
 
-## 🛠️ Tecnologias utilizadas
+## Tecnologias utilizadas
 
 - **Appium** – automação de aplicativos mobile nativos
 - **WebdriverIO** – framework de testes E2E
@@ -33,7 +33,7 @@ Automatizar um cenário funcional simples (soma de dois números) no aplicativo 
 - Android Studio (com um emulador Android configurado)
 - Appium e driver UiAutomator2 instalados
 
-## ▶️ Como executar
+## Como executar
 
 1. Clone o repositório:
 ```
